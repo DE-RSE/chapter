@@ -16,16 +16,24 @@ Our meetings include short talks about anything related to RSE (research data ma
 
 ## News
 
-Next event: **Thursday, November 26**, 18:00 – 19:30, at the LMU University Library - ([Register here](https://pad.okfn.de/p/rse-muc-meetup6-26)):
+Next event: **Thursday, January 28**, 18:00 – 19:30, at the LMU University Library - ([Register here](https://pad.okfn.de/p/rse-muc-meetup1-27)):
 
 - Introductions and general announcements
-- Talk: [Gramps Web](https://www.grampsweb.org/)  (David Straub, Hochschule München)
-- Talk: The [EBRAINS Research Infrastructure](https://ebrains.eu/) (Reema Gupta, LMU)
+- Talk: Managing community contributions - Experiences with the [Google Summer of Code](https://summerofcode.withgoogle.com/) (Gerasimos Chourdakis, Univ. of Stuttgart / TUM)
+- Planning activities for 2027
 - Closing remarks and planning next meetings: We are looking for speakers!
 
-Afterwards: Visit to a nearby Christmas market.
+Afterwards: Dinner at [Café Puck](https://cafe-puck.de/).
 
 By default at the LMU University Library, unless announced otherwise. Speak up if you are interested in hosting!
+
+Next planned meetings in 2027:
+
+- 25.03.
+- 20.05.
+- 29.07.
+- 30.09.
+- 25.11.
 
 ## Join the group
 
@@ -36,6 +44,9 @@ Get the latest updates and say hi in our:
 
 ## Past activity
 
+- 2026-11-26: Sixth meeting in 2026, at the LMU University Library - [Meeting notes](https://pad.okfn.de/p/rse-muc-meetup6-26)
+   - Talk: [Gramps Web](https://www.grampsweb.org/)  (David Straub, Hochschule München)
+   - Talk: The [EBRAINS Research Infrastructure](https://ebrains.eu/) (Reema Gupta, LMU)
 - 2026-10-01: Fifth meeting in 2026, at the LMU University Library - [Meeting notes](https://pad.okfn.de/p/rse-muc-meetup5-26)
    - Talk: ComIn, the ICON Community Interface (Kerstin Hartung, DLR)
    - Talk: Experiences of vibe-coding an [R-port of a Python package](https://github.com/dlce-eva/rcsvw) (Robert Forkel, MPI EVA)
